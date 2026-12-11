@@ -1,5 +1,5 @@
-"[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&color=FFD8D8&lines=C+%2B+H+%2C+Free+Int+%E1%AF%93%E1%A1%A3%F0%90%AD%A9)](https://git.io)"
- https://www.google.com/search?q=c%C3%A1ch+kh%C3%B4ng+hi%E1%BB%87n+ng%C6%B0%E1%BB%9Di+theo+d%C3%B5i+tr%C3%AAn+github&oq=c%C3%A1ch+kh%C3%B4ng+hi%E1%BB%87n+ng%C6%B0%E1%BB%9Di+theo+d%C3%B5i+tr%C3%AAn+github&gs_lcrp=EgZjaHJvbWUyBggAEEUYOdIBCjE1MjU5ajBqMjmoAgCwAgE&client=ms-android-oppo-rev1&sourceid=chrome-mobile&ie=UTF-8&mstk=AUtExfAQqA76ka_Z28zbr0Kfobl2lMwPjjJmKDbvTc1d046cu_wZAZ2L4fBeQrpd_yI1UlBDI8ZIa7ZcoP2L7lo16xpwH9eDSgQCFtI-hqm4dK0ML6L2eeiToAR-gPjzGi_B7cxnuDgoaCIcv0kQOWxF7BTyBpo4s7Sf577_u8VXwjSmw6aHeqnJacEcVQwYshLnc_kgTlHqdVPQlAlCgp8Cyyit7oPa4xH38bJfxVexcU05S87o_nrtZypi6rLJNhbtlux1LF9naofpu19yj9oEek-abEkmHMwBSXkCNeBT6OCXkOcWnkxZM2rm-tLsQaSwVuCDtHTyNLXxfg&csuir=1&mtid=jwcca-OtL5LX1e8Psvfe4Ag&aioh=3&aep=154&udm=50#:~:text=%5B!%5BTyping%20SVG%5D(https%3A//readme%2Dtyping%2Dsvg.herokuapp.com/%3Ffont%3DFira%2BCode%26color%3DFFD8D8%26lines%3DC%2B%252B%2BH%2B%252C%2BFree%2BInt%2B%25E1%25AF%2593%25E1%25A1%25A3%25F0%2590%25AD%25A9)%5D(https%3A//git.io)
+   "[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Fira+Code&color=FFD8D8&lines=C+%2B+H+%2C+Free+Int+%E1%AF%93%E1%A1%A3%F0%90%AD%A9)](https://git.io)"
+
 <p align="center">
   <img src="7d8b1d84e2471ad2b5b1c3e9e1181e58.gif" width="400px" alt="GIF">
 </p>
